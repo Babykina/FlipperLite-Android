@@ -1,0 +1,14 @@
+# Node / Expo
+node_modules/
+.expo/
+.expo-shared/
+android/
+ios/
+build/
+.gradle/
+*.log
+.DS_Store
+
+# AIDE / Android
+*.iml
+local.properties
